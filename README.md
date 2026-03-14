@@ -1,10 +1,14 @@
-# MetaSync464 - C++ RSPS (Protocol 464)
+# MetaSync464 - C++ RSPS (Protocol #464)
 
-A modern C++ RuneScape Private Server targeting **protocol 464**. Originally forked from [AsioRSPS](https://github.com/dozmus/runesource) (protocol 317), this project has been extensively upgraded with full gameplay systems.
+A modern C++ RuneScape Private Server targeting **protocol 464**. 
+
+Originally forked from [AsioRSPS](https://github.com/dozmus/runesource) (protocol #317), this project has been extensively upgraded with gameplay-ready framework.
 
 ## Summary
 
-This server provides a functional RS2 experience with combat, skills, equipment, magic, and player persistence. It uses ASIO for high-performance networking and includes a complete packet handling framework for the 464 client protocol.
+This framework provides a functional RS2 experience with scaffolding implemented for: combat, skills, equipment, magic, along with player persistence. 
+
+It uses ASIO for high-performance networking and includes complete packet handling for the #464 protocol.
 
 ## Cache
 
@@ -21,22 +25,22 @@ https://rune-server.org/threads/paragon-464-official.547511/
 - Update server for cache delivery (JS5)
 - BZIP2/ZLIB compression support
 
-### Combat System
+### Combat System Support
 - Full combat triangle (Melee, Ranged, Magic)
 - Combat formulas with accuracy and max hit calculations
 - Hit queue and projectile handling
 - Special attacks support
 
-### Equipment & Items
+### Equipment & Items Support
 - Equipment slots with stat bonuses
 - Inventory management
 - Weapon definitions and attack styles
 
-### Skills
+### Skills Support
 - Skill system with experience tracking
 - Level calculations
 
-### Magic
+### Magic Support
 - Spell system with rune requirements
 - Spellbook support
 
