@@ -6,6 +6,10 @@ A modern C++ RuneScape Private Server targeting **protocol 464**. Originally for
 
 This server provides a functional RS2 experience with combat, skills, equipment, magic, and player persistence. It uses ASIO for high-performance networking and includes a complete packet handling framework for the 464 client protocol.
 
+## Cache
+
+https://rune-server.org/threads/paragon-464-official.547511/
+
 ## Features
 
 ### Core
