@@ -1,19 +1,52 @@
-# C++ AsioRSPS
+# MetaSync464 - C++ RSPS (Protocol 464)
 
-This is a modern C++ skeleton for a RuneScape Private Server. It uses [ASIO](https://think-async.com/) for networking and provides only the minimal set of features needed to support:
+A modern C++ RuneScape Private Server targeting **protocol 464**. Originally forked from [AsioRSPS](https://github.com/dozmus/runesource) (protocol 317), this project has been extensively upgraded with full gameplay systems.
 
-- Basic walking
-- Multiplayer functionality
+## Summary
 
-The architecture is inspired by [RuneSource](https://github.com/dozmus/runesource).
+This server provides a functional RS2 experience with combat, skills, equipment, magic, and player persistence. It uses ASIO for high-performance networking and includes a complete packet handling framework for the 464 client protocol.
 
 ## Features
 
-- ASIO-based networking (header-only, no Boost required) **(included in vendor/)**
+### Core
+- **Protocol 464** support (upgraded from 317)
+- ASIO-based networking (header-only, no Boost required)
 - Player connection handling and movement processing
-- Multiplayer synchronization
-- Logging via [spdlog](https://github.com/gabime/spdlog) **(included in vendor/)**
-- Lightweight and extensible design
+- Multiplayer synchronization with player/NPC updating
+- Logging via [spdlog](https://github.com/gabime/spdlog)
+- Update server for cache delivery (JS5)
+- BZIP2/ZLIB compression support
+
+### Combat System
+- Full combat triangle (Melee, Ranged, Magic)
+- Combat formulas with accuracy and max hit calculations
+- Hit queue and projectile handling
+- Special attacks support
+
+### Equipment & Items
+- Equipment slots with stat bonuses
+- Inventory management
+- Weapon definitions and attack styles
+
+### Skills
+- Skill system with experience tracking
+- Level calculations
+
+### Magic
+- Spell system with rune requirements
+- Spellbook support
+
+### Player Systems
+- Player save/load functionality
+- Action queue system
+- Chat and commands
+
+### Packet Handlers
+- Walking and movement
+- Interface interactions
+- NPC/Player interactions
+- Object interactions
+- Item operations (wield, switch, drop)
 
 ## Build Options
 
